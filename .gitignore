@@ -1,0 +1,8 @@
+# Compiled COBOL programs
+build/FILECONV
+
+# Temporary sort file
+build/TEMP.dat
+
+# macOS files
+.DS_Store
